@@ -1,0 +1,7 @@
+ticket_id,text,expected_label
+T001,I was CHARGED twice.,billing
+T002,I forgot my password.,account_access
+T003,The app crashes on launch.,technical_issue
+T004,My card was billed twice.,billing
+T005,"My password is fine, but the app crashes.",technical_issue
+T006,How do I change my display name?,needs_review

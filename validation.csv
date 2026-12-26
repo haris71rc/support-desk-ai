@@ -1,0 +1,9 @@
+ticket_id,text,expected_label
+V001,I was charged twice.,billing
+V002,My card was billed twice.,billing
+V003,I was billed the wrong amount.,billing
+V004,Please send my invoice.,billing
+V005,I forgot my password.,account_access
+V006,The app freezes on launch.,technical_issue
+V007,How do I change my display name?,needs_review
+V008,"I was billed yesterday, but the app crashes now.",technical_issue
